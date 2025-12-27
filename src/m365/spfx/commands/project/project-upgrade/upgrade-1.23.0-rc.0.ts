@@ -78,7 +78,7 @@ module.exports = [
     }
   }
 ];`),
-  new FN015008_FILE_eslintrc_js(false),
-  new FN002021_DEVDEP_rushstack_eslint_config('4.5.2', false),
-  new FN002032_DEVDEP_typescript_eslint_parser('8.46.2', false)
+  new FN015008_FILE_eslintrc_js({ add: false }),
+  new FN002021_DEVDEP_rushstack_eslint_config({ packageVersion: '4.5.2', add: false }),
+  new FN002032_DEVDEP_typescript_eslint_parser({ packageVersion: '8.46.2', add: false })
 ];
