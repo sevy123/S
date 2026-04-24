@@ -1344,6 +1344,11 @@ const sidebars: SidebarsConfig = {
           event: [
             {
               type: 'doc',
+              label: 'event get',
+              id: 'cmd/outlook/event/event-get'
+            },
+            {
+              type: 'doc',
               label: 'event cancel',
               id: 'cmd/outlook/event/event-cancel'
             },
